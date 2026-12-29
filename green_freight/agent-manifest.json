@@ -1,0 +1,85 @@
+{
+  "brand": "VerdeHaul Green Freight Assistant",
+  "networks": [
+    {
+      "name": "verdehaul_green_freight",
+      "front_man": "verdehaul_assistant",
+      "hocon": "./verdehaul_green_freight.network.json",
+      "description": "Inspect low-emission industrial haulage vehicles, calculate deterministic freight cost and transport CO2e emissions, book a demo pickup dispatch, and consult AndesPack Byproduct Ledger and CircLab Valorizer Hub.",
+      "tags": [
+        "agentified-website",
+        "industrial-symbiosis",
+        "green-logistics"
+      ],
+      "sample_queries": [
+        "Which low-emission vehicles do you operate, and what are their payload limits and per-km rates?",
+        "Calculate a freight quote and transport CO2e for 2,000 kg of rpet_flakes over 18 km.",
+        "Book a demo pickup dispatch for 2,000 kg of rpet_flakes over 18 km on 2027-01-15 for AndesPack (ops@andespack.example).",
+        "Ask AndesPack Byproduct Ledger which byproduct lots are available for pickup.",
+        "Ask CircLab Valorizer Hub how much CO2e diverting 2,000 kg of rPET flakes avoids.",
+        "Can you haul hazardous chemical waste, clear customs internationally, or charge a credit card?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://127.0.0.1:8101",
+    "http://localhost:8102"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the industrial symbiosis partner sites in allowed_peers after the visitor agrees on the consent card, plus page-local actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "verdehaul_green_freight",
+    "front_man": "verdehaul_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1e3a5f"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "verdehaul_green_freight",
+        "front_man": "verdehaul_assistant",
+        "aliases": [
+          "verdehaul_green_freight",
+          "verdehaul_assistant"
+        ],
+        "url": "verdehaul_green_freight"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_freight_state",
+      "calculate_route_quote",
+      "book_pickup_dispatch",
+      "dispatch_pickup"
+    ]
+  }
+}

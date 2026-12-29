@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "andespack_byproduct_ledger",
+      "front_man": "andespack_assistant",
+      "aliases": [
+        "andespack_byproduct_ledger",
+        "andespack_assistant"
+      ],
+      "url": "andespack_byproduct_ledger"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

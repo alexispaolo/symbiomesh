@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "verdehaul_green_freight"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "circlab_valorizer_hub",
+      "front_man": "circlab_assistant",
+      "aliases": [
+        "circlab_valorizer_hub",
+        "circlab_assistant"
+      ],
+      "url": "circlab_valorizer_hub"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

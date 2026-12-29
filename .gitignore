@@ -1,0 +1,4 @@
+node_modules/
+deploy_out/
+.DS_Store
+*.log

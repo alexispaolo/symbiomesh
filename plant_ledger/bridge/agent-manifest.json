@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "andespack_byproduct_ledger"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

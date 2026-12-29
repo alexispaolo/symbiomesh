@@ -1,0 +1,85 @@
+{
+  "brand": "CircLab Valorizer Hub Assistant",
+  "networks": [
+    {
+      "name": "circlab_valorizer_hub",
+      "front_man": "circlab_assistant",
+      "hocon": "./circlab_valorizer_hub.network.json",
+      "description": "Evaluate industrial byproduct compatibility, calculate processing yield, net payout or gate fee, and avoided CO2e lifecycle impact, stage and lock demo intake agreements, and consult partner plants and green freight.",
+      "tags": [
+        "agentified-website",
+        "industrial-symbiosis",
+        "lca-valorization"
+      ],
+      "sample_queries": [
+        "Which material streams do you process, and what are your purity thresholds and CO2e avoidance factors?",
+        "Evaluate 2,000 kg of rpet_flakes at 97.5% purity and 0.4% moisture.",
+        "Stage an intake offer for 2,000 kg of rpet_flakes at 97.5% purity and 0.4% moisture.",
+        "Ask AndesPack Byproduct Ledger what lots are currently available for transfer.",
+        "Ask VerdeHaul Green Freight for a haulage quote for 2,000 kg of rpet_flakes over 18 km.",
+        "Can you process asbestos, battery acid, or issue official government carbon credits?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://127.0.0.1:8101",
+    "http://[::1]:8103"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the industrial symbiosis partner sites in allowed_peers after the visitor agrees on the consent card, plus page-local actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "circlab_valorizer_hub",
+    "front_man": "circlab_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0f4c5c"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "circlab_valorizer_hub",
+        "front_man": "circlab_assistant",
+        "aliases": [
+          "circlab_valorizer_hub",
+          "circlab_assistant"
+        ],
+        "url": "circlab_valorizer_hub"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_valorizer_state",
+      "evaluate_batch",
+      "stage_intake_offer",
+      "lock_intake_agreement"
+    ]
+  }
+}

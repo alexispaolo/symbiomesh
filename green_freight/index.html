@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VerdeHaul Green Freight &amp; Compliance | SymbioMesh</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./script.js"></script>
+  <script type="module" src="./site.js"></script>
+  <script type="module" src="./oaw-trust-inspector.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-lockup">
+        <img src="./favicon.svg" alt="" width="36" height="36">
+        <div>
+          <span class="eyebrow">SymbioMesh · Open Agentic Web Node 3/3</span>
+          <h1 id="fact-facility">VerdeHaul Green Freight &amp; Compliance</h1>
+        </div>
+      </div>
+      <nav class="peer-nav" aria-label="SymbioMesh Partner Sites">
+        <a href="http://127.0.0.1:8101/" data-partner-link="andespack">← AndesPack Byproduct Ledger</a>
+        <a href="http://localhost:8102/" data-partner-link="circlab">← CircLab Valorizer Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h2>Low-Emission Industrial Haulage with Origin-Isolated Dispatch Confirmation</h2>
+        <p>VerdeHaul connects industrial byproduct generators and material valorizers with electric and B100 biodiesel haulage. Partner agents can query live route quotes through our action bridge and open our origin-isolated confirmation window so visitor contact details never leak to third-party chats.</p>
+      </div>
+      <dl class="facility-facts">
+        <div><dt>Service Area</dt><dd id="fact-location">Metropolitan Quito &amp; Inter-Andean Industrial Corridor (up to 350 km)</dd></div>
+        <div><dt>Dispatch Hours</dt><dd id="fact-hours">Monday–Saturday 06:30–19:00</dd></div>
+        <div><dt>Dispatch Desk</dt><dd id="fact-contact">dispatch@verdehaul.example</dd></div>
+        <div><dt>Policy</dt><dd id="fact-policy">Non-hazardous circular loads only; simulated demo dispatch issues a reference code with no real truck or charge.</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="fleet-heading">
+      <div class="section-head">
+        <h2 id="fleet-heading">Low-Emission Industrial Fleet</h2>
+        <span class="pill">Cross-Site Dispatch Window Supported</span>
+      </div>
+      <div id="fleet-grid" class="lots-grid"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="quote-heading">
+      <h2 id="quote-heading">Route Quote &amp; Demo Chain-of-Custody Dispatch</h2>
+      <form id="dispatch-form" class="reserve-form">
+        <label>
+          Material Stream
+          <select name="category">
+            <option value="rpet_flakes">rPET Trim Flakes (rpet_flakes)</option>
+            <option value="organic_biomass">Organic Biomass (organic_biomass)</option>
+            <option value="kraft_board">Kraft Board Offcuts (kraft_board)</option>
+            <option value="aluminum_scrap">5052 Aluminum Scrap (aluminum_scrap)</option>
+          </select>
+        </label>
+        <label>
+          Payload Weight (kg)
+          <input type="number" name="weightKg" value="2000" min="100" max="15000" required>
+        </label>
+        <label>
+          One-Way Distance (km)
+          <input type="number" name="distanceKm" value="18" min="1" max="350" required>
+        </label>
+        <label>
+          Pickup Date
+          <input type="date" name="pickupDate" value="2027-01-15" required>
+        </label>
+        <label>
+          Organization
+          <input type="text" name="organization" placeholder="e.g. AndesPack Industrial Plant" required maxlength="100">
+        </label>
+        <label>
+          Contact Email
+          <input type="email" name="email" placeholder="ops@andespack.example" required maxlength="120">
+        </label>
+        <label>
+          Origin Dock Address
+          <input type="text" name="originDock" placeholder="North Gate B, Km 12" required maxlength="160">
+        </label>
+        <div class="btn-row">
+          <button type="button" id="btn-calc-quote" class="btn-secondary">Calculate Quote</button>
+          <button type="submit" class="btn-primary">Book Demo Dispatch</button>
+        </div>
+      </form>
+      <div id="quote-preview"></div>
+      <p id="form-feedback" class="feedback" role="status"></p>
+      <div id="latest-dispatch"></div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask VerdeHaul Green Freight</h2>
+      <p>Check fleet payload limits, compute deterministic freight costs and transport CO2e, book a demo pickup dispatch, or consult AndesPack Byproduct Ledger and CircLab Valorizer Hub.</p>
+      <p class="assistant-note">Your messages and the page data the assistant reads go to the LLM provider you choose in AI model settings below. Partner sites are contacted only after you approve the consent card, and irreversible dispatches require your confirmation.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the freight estimator directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <oaw-trust-inspector manifest="./agent-manifest.json"></oaw-trust-inspector>
+  </main>
+
+  <footer class="footer container">
+    <p>Part of <strong>SymbioMesh</strong> — Open Agentic Web Industrial Symbiosis Network (MVP Profile 0.3). Demo logistics only; no real shipments or charges occur.</p>
+  </footer>
+</body>
+</html>

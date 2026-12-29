@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AndesPack Industrial Plant — Byproduct Ledger | SymbioMesh</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./script.js"></script>
+  <script type="module" src="./site.js"></script>
+  <script type="module" src="./oaw-trust-inspector.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-lockup">
+        <img src="./favicon.svg" alt="" width="36" height="36">
+        <div>
+          <span class="eyebrow">SymbioMesh · Open Agentic Web Node 1/3</span>
+          <h1 id="fact-facility">AndesPack Industrial Plant — Byproduct Ledger</h1>
+        </div>
+      </div>
+      <nav class="peer-nav" aria-label="SymbioMesh Partner Sites">
+        <a href="http://localhost:8102/" data-partner-link="circlab">CircLab Valorizer Hub →</a>
+        <a href="http://[::1]:8103/" data-partner-link="verdehaul">VerdeHaul Green Freight →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h2>Divert Secondary Industrial Materials Without Closed Middlemen</h2>
+        <p>AndesPack publishes non-hazardous thermoforming, food-processing, packaging, and stamping byproducts directly on the Open Agentic Web. Inspect live lots below or use the browser-resident assistant to evaluate compatibility with CircLab Valorizer Hub and quote green haulage with VerdeHaul.</p>
+      </div>
+      <dl class="facility-facts">
+        <div><dt>Location</dt><dd id="fact-location">Industrial Park Kilometro 12, Quito</dd></div>
+        <div><dt>Dock Hours</dt><dd id="fact-hours">Monday–Saturday 07:00–17:00</dd></div>
+        <div><dt>Dock Contact</dt><dd id="fact-contact">symbiosis-dock@andespack.example</dd></div>
+        <div><dt>Policy</dt><dd id="fact-policy">Non-hazardous industrial byproducts only; demo reservation holds stock in this tab with no payment.</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="lots-heading">
+      <div class="section-head">
+        <h2 id="lots-heading">Available Byproduct Lots</h2>
+        <span class="pill">Static CORS-Enabled Ledger · Zero Backend Required</span>
+      </div>
+      <div id="lots-grid" class="lots-grid"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="sim-heading">
+      <div class="section-head" style="margin-top:0;">
+        <h2 id="sim-heading">Zero-Key Symbiosis Corridor Workbench (3-Node Mass Balance &amp; CO2e)</h2>
+        <span class="pill">Works Without Any API Key · Deterministic Math</span>
+      </div>
+      <p class="muted">Preview end-to-end circular economics across AndesPack, CircLab Valorizer Hub, and VerdeHaul Green Freight instantly—then use the BYOK multi-agent assistant below to execute live cross-site consent and dispatch.</p>
+      <div class="reserve-form">
+        <label>
+          Byproduct Lot
+          <select id="sim-lot">
+            <option value="LOT-RPET-01">LOT-RPET-01 — Clear rPET Trim Flakes</option>
+            <option value="LOT-BIOM-02">LOT-BIOM-02 — Fruit &amp; Grain Biomass</option>
+            <option value="LOT-CARD-03">LOT-CARD-03 — Baled Kraft Board Offcuts</option>
+            <option value="LOT-ALUM-04">LOT-ALUM-04 — Clean 5052 Aluminum Scrap</option>
+          </select>
+        </label>
+        <label>
+          Batch Mass (kg)
+          <input type="number" id="sim-kg" value="2000" min="250" max="4200" step="50">
+        </label>
+        <label>
+          Corridor Distance (km)
+          <input type="number" id="sim-dist" value="18" min="1" max="350">
+        </label>
+        <div class="sim-btns">
+          <button type="button" id="sim-allocate-btn" class="btn-primary">Load into Transfer Plan</button>
+          <button type="button" id="sim-hash-btn" class="btn-secondary">Seal SHA-256 Dossier</button>
+        </div>
+      </div>
+      <div id="sim-output"></div>
+      <div id="sim-dossier-out"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="plan-heading">
+      <h2 id="plan-heading">Symbiosis Transfer Allocation Plan</h2>
+      <div id="plan-list"></div>
+      <div id="plan-totals" class="plan-totals"></div>
+      <p id="form-feedback" class="feedback" role="status"></p>
+
+      <form id="reservation-form" class="reserve-form">
+        <label>
+          Receiving Organization
+          <input type="text" name="receiverOrganization" placeholder="e.g. EcoLoop Materials S.A." required maxlength="100">
+        </label>
+        <label>
+          Operations Contact Email
+          <input type="email" name="contactEmail" placeholder="ops@ecoloop.example" required maxlength="120">
+        </label>
+        <label>
+          Requested Pickup Date
+          <input type="date" name="pickupDate" value="2027-01-15" required>
+        </label>
+        <button type="submit" class="btn-primary">Log Demo Reservation</button>
+      </form>
+      <div id="latest-reservation"></div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask AndesPack Byproduct Ledger</h2>
+      <p>Inspect byproduct lots, allocate kilograms, reserve a transfer lot, or ask partner sites CircLab Valorizer Hub and VerdeHaul Green Freight for LCA compatibility and haulage dispatch.</p>
+      <p class="assistant-note">Your messages and the page data the assistant reads go to the LLM provider you choose in AI model settings below. Partner sites are contacted only after you approve the consent card, and irreversible reservations require your explicit confirmation.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the byproduct ledger directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <oaw-trust-inspector manifest="./agent-manifest.json"></oaw-trust-inspector>
+  </main>
+
+  <footer class="footer container">
+    <p>Part of <strong>SymbioMesh</strong> — Open Agentic Web Industrial Symbiosis Network (MVP Profile 0.3). Demo ledger only; no financial transactions occur.</p>
+  </footer>
+</body>
+</html>

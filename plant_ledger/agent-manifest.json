@@ -1,0 +1,85 @@
+{
+  "brand": "AndesPack Byproduct Ledger Assistant",
+  "networks": [
+    {
+      "name": "andespack_byproduct_ledger",
+      "front_man": "andespack_assistant",
+      "hocon": "./andespack_byproduct_ledger.network.json",
+      "description": "Inspect industrial byproduct lots, check purity and landfill disposal avoidance, allocate kilograms to a transfer plan, reserve a demo transfer lot, and consult partner valorizers and green freight carriers.",
+      "tags": [
+        "agentified-website",
+        "industrial-symbiosis",
+        "circular-economy"
+      ],
+      "sample_queries": [
+        "Which byproduct lots are available right now, and what are their purity levels and avoided landfill costs?",
+        "Allocate 2,000 kg of clear rPET trim flakes and 1,500 kg of kraft board offcuts to my transfer plan.",
+        "Ask CircLab Valorizer Hub if our clear rPET flakes qualify for pelletizing and how much CO2e diverting 2,000 kg saves.",
+        "Ask VerdeHaul Green Freight how much it costs to haul 2,000 kg of rPET over 18 km.",
+        "Reserve my current transfer plan for pickup on 2027-01-15 under EcoLoop Materials (contact ops@ecoloop.example).",
+        "Can you process hazardous chemical solvents or issue binding bank wire invoices here?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:8102",
+    "http://[::1]:8103"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the industrial symbiosis partner sites in allowed_peers after the visitor agrees on the consent card, plus page-local actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "andespack_byproduct_ledger",
+    "front_man": "andespack_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0f5132"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "andespack_byproduct_ledger",
+        "front_man": "andespack_assistant",
+        "aliases": [
+          "andespack_byproduct_ledger",
+          "andespack_assistant"
+        ],
+        "url": "andespack_byproduct_ledger"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_plant_state",
+      "allocate_lot",
+      "set_allocation_quantities",
+      "reserve_transfer_lot"
+    ]
+  }
+}

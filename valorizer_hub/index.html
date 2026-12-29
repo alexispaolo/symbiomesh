@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CircLab Valorizer Hub — Material Intake &amp; LCA Estimator | SymbioMesh</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./script.js"></script>
+  <script type="module" src="./site.js"></script>
+  <script type="module" src="./oaw-trust-inspector.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-lockup">
+        <img src="./favicon.svg" alt="" width="36" height="36">
+        <div>
+          <span class="eyebrow">SymbioMesh · Open Agentic Web Node 2/3</span>
+          <h1 id="fact-facility">CircLab Valorizer Hub — Material Intake &amp; LCA Estimator</h1>
+        </div>
+      </div>
+      <nav class="peer-nav" aria-label="SymbioMesh Partner Sites">
+        <a href="http://127.0.0.1:8101/" data-partner-link="andespack">← AndesPack Byproduct Ledger</a>
+        <a href="http://[::1]:8103/" data-partner-link="verdehaul">VerdeHaul Green Freight →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h2>Turn Industrial Secondary Streams into Verified Circular Feedstock</h2>
+        <p>CircLab operates four certified material-recovery lines and exposes its deterministic compatibility, recovery yield, payout, and ISO-based CO2e avoidance calculator to both visitors and partner agents across the Open Agentic Web.</p>
+      </div>
+      <dl class="facility-facts">
+        <div><dt>Location</dt><dd id="fact-location">Eco-Industrial Zone Sur, Quito</dd></div>
+        <div><dt>Intake Hours</dt><dd id="fact-hours">Monday–Friday 08:00–18:00</dd></div>
+        <div><dt>Intake Lab</dt><dd id="fact-contact">intake-lab@circlab.example</dd></div>
+        <div><dt>Policy</dt><dd id="fact-policy">Accepts certified non-hazardous streams only; demo agreement holds a simulated quote with no wire transfer.</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="lines-heading">
+      <div class="section-head">
+        <h2 id="lines-heading">Certified Valorization Lines &amp; LCA Factors</h2>
+        <span class="pill">Bridge-Shared Compatibility Engine</span>
+      </div>
+      <div id="lines-grid" class="lots-grid"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="calc-heading">
+      <h2 id="calc-heading">Batch Compatibility &amp; CO2e Estimator</h2>
+      <form id="eval-form" class="reserve-form">
+        <label>
+          Material Stream
+          <select name="category">
+            <option value="rpet_flakes">rPET Trim Flakes (rpet_flakes)</option>
+            <option value="organic_biomass">Organic Biomass (organic_biomass)</option>
+            <option value="kraft_board">Kraft Board Offcuts (kraft_board)</option>
+            <option value="aluminum_scrap">5052 Aluminum Scrap (aluminum_scrap)</option>
+          </select>
+        </label>
+        <label>
+          Batch Mass (kg)
+          <input type="number" name="kg" value="2000" min="100" max="50000" required>
+        </label>
+        <label>
+          Purity (%)
+          <input type="number" name="purityPct" value="97.5" min="0" max="100" step="0.1" required>
+        </label>
+        <label>
+          Moisture (%)
+          <input type="number" name="moisturePct" value="0.4" min="0" max="100" step="0.1" required>
+        </label>
+        <button type="submit" class="btn-primary">Evaluate &amp; Stage Offer</button>
+      </form>
+
+      <div id="staged-offer"></div>
+      <p id="form-feedback" class="feedback" role="status"></p>
+
+      <form id="lock-form" class="reserve-form">
+        <label>
+          Supplying Plant / Organization
+          <input type="text" name="supplierOrganization" placeholder="e.g. AndesPack Industrial Plant" required maxlength="100">
+        </label>
+        <label>
+          Target Delivery Date
+          <input type="date" name="targetDeliveryDate" value="2027-01-16" required>
+        </label>
+        <button type="submit" class="btn-primary">Lock Demo Intake Agreement</button>
+      </form>
+      <div id="latest-agreement"></div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask CircLab Valorizer Hub</h2>
+      <p>Evaluate byproduct compatibility, calculate net payouts and avoided CO2e emissions, lock demo intake agreements, or consult AndesPack Byproduct Ledger and VerdeHaul Green Freight.</p>
+      <p class="assistant-note">Your messages and the page data the assistant reads go to the LLM provider you choose in AI model settings below. Partner sites are contacted only after you approve the consent card, and irreversible agreements require your confirmation.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the LCA estimator directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <oaw-trust-inspector manifest="./agent-manifest.json"></oaw-trust-inspector>
+  </main>
+
+  <footer class="footer container">
+    <p>Part of <strong>SymbioMesh</strong> — Open Agentic Web Industrial Symbiosis Network (MVP Profile 0.3). Demo estimator only; no funds are transferred.</p>
+  </footer>
+</body>
+</html>
