@@ -45,6 +45,16 @@ It reads only the site's same-origin `agent-manifest.json` and `.network.json` (
 
 ---
 
+## Screenshots (Captured Live from Production HTTPS)
+
+| Zero-Key Corridor Workbench + SHA-256 Dossier | `<oaw-trust-inspector>` v2.0 (Live Web Crypto SHA-256) |
+|---|---|
+| ![AndesPack Corridor Workbench](docs/screenshots/01_andespack_corridor_workbench.png) | ![OAW Trust Inspector](docs/screenshots/02_oaw_trust_inspector_sha256.png) |
+
+| CircLab Valorizer Hub (LCA & Staged Offer) | VerdeHaul Green Freight (Electric Fleet & Quote) |
+|---|---|
+| ![CircLab Valorizer Hub](docs/screenshots/03_circlab_valorizer_hub.png) | ![VerdeHaul Green Freight](docs/screenshots/04_verdehaul_green_freight.png) |
+
 ## Local Verification & Conformance (Node.js 22+)
 
 ```bash
