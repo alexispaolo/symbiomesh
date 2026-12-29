@@ -75,7 +75,7 @@ if (!args.dest || !args.plant || !args.valorizer || !args.freight) {
   process.exit(2);
 }
 
-const cleanOrigin = (u) => new URL(u).origin;
+const cleanOrigin = (u) => new URL(u.includes("://") ? u : `https://${u}`).origin;
 const sites = [
   {
     folder: "plant_ledger",

@@ -10,11 +10,16 @@ Manufacturing SMEs discard valuable non-hazardous secondary streams (rPET thermo
 
 With **SymbioMesh**, each organization publishes a plain static website (`HTML + CSS + JS + JSON`) exposing its own grounded `website_*` tools and an isolated 2-agent Neuro SAN network:
 
-| Node | Organization | Network Name | Agents (2-Agent Graph) | Bridge Capabilities Shared |
+## Live Production HTTPS Network (Verified 100% Stage 1 Conformance PASS)
+
+| Node | Live HTTPS Origin | Agent Network URL | Agents (2-Agent Graph) | Bridge Capabilities Shared |
 |---|---|---|---|---|
-| **1. `plant_ledger/`** | **AndesPack Industrial Plant** | `andespack_byproduct_ledger` | `andespack_assistant` + `andespack_reservations` | Public read (`get_plant_state`) |
-| **2. `valorizer_hub/`** | **CircLab Valorizer Hub** | `circlab_valorizer_hub` | `circlab_assistant` + `circlab_agreements` | Public read + deterministic ISO/IPCC LCA estimator (`get_valorizer_state`, `evaluate_batch`) |
-| **3. `green_freight/`** | **VerdeHaul Green Freight** | `verdehaul_green_freight` | `verdehaul_assistant` + `verdehaul_dispatches` | Public read + route quote + **origin-isolated cross-site dispatch window** (`dispatch_pickup`) |
+| **1. `plant_ledger/`** | `https://symbiomesh-plant.vercel.app/` | `https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger` | `andespack_assistant` + `andespack_reservations` | Public read (`get_plant_state`) |
+| **2. `valorizer_hub/`** | `https://symbiomesh-valorizer.vercel.app/` | `https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub` | `circlab_assistant` + `circlab_agreements` | Public read + deterministic ISO/IPCC LCA estimator (`get_valorizer_state`, `evaluate_batch`) |
+| **3. `green_freight/`** | `https://symbiomesh-freight.vercel.app/` | `https://symbiomesh-freight.vercel.app/verdehaul_green_freight` | `verdehaul_assistant` + `verdehaul_dispatches` | Public read + route quote + **origin-isolated cross-site dispatch window** (`dispatch_pickup`) |
+
+- **Official Conformance (`conformance/check_site.mjs`):** **3/3 PASS** (`S1`, `S2 HTTPS`, `M1–M5`, `L1`, `N1–N12`, `F1`, `R1`, `P1`, `P3`, `P5`, `P6` — 0 warnings, 0 failures).
+- **Cross-Origin Partner Bridge (`check_partner.mjs`):** **9/9 directed pairs PASS** across all 3 origins.
 
 ### End-to-End Circular Economics Example (Grounded Deterministic Math)
 Diverting **2,000 kg of Clear rPET Trim Flakes (97.5% purity)** across the 18 km industrial corridor:

@@ -8,6 +8,12 @@ Three independent static websites with 2-agent browser networks that connect fac
 
 ---
 
+## Live URLs & Repository (Ready to Paste into Devpost)
+- **Primary Live Demo URL (Try it out / Site URL):** `https://symbiomesh-plant.vercel.app/`
+- **Partner Node 2 (CircLab Valorizer Hub):** `https://symbiomesh-valorizer.vercel.app/`
+- **Partner Node 3 (VerdeHaul Green Freight):** `https://symbiomesh-freight.vercel.app/`
+- **Public GitHub Repository (Apache-2.0):** `https://github.com/alexispaolo/symbiomesh`
+
 ## Inspiration
 Small and mid-sized industrial manufacturers discard high-purity secondary streams (clear rPET thermoforming trim, food-processing biomass, virgin kraft board offcuts, 5052 aluminum scrap) because connecting a generator plant, a certified valorizer, and a low-emission carrier typically requires closed B2B SaaS platforms with high fees and lock-in.
 
