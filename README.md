@@ -83,3 +83,8 @@ Generates 3 ready-to-publish static roots with rewritten HTTPS partner URLs, exa
 
 ## License
 Apache-2.0
+
+---
+
+### Commercial Starter Kit & Custom Circular / B2B Prototypes
+Want the packaged 3-origin Open Agentic Web starter kit or a custom zero-backend rPET / RFQ calculator built in 48 hours? Explore **[SIXELA Kits](https://sixela-kits.vercel.app)** and 10 live prototypes at **[SIXELA Labs Demos](https://sixela-demos.vercel.app)**.
