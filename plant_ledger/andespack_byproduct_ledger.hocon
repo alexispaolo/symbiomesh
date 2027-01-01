@@ -29,7 +29,10 @@
         "https://montbaga.github.io/agent-customs/agent_customs": "Agent Customs",
         "https://foxapis.com/agentic/counterparty_check": "Counterparty Check",
         "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
-        "https://agent-atlas-phi.vercel.app/agent_atlas": "Agent Atlas"
+        "https://agent-atlas-phi.vercel.app/agent_atlas": "Agent Atlas",
+        "https://ablepath-commons.pages.dev/ablepath_commons": "AblePath Open-AT Commons",
+        "https://ablepath-vault.pages.dev/ablepath_vault": "AblePath Worker Sovereign Vault",
+        "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield"
     },
 
     "commondefs": {
@@ -99,6 +102,8 @@ How to work:
 - For receiver compliance screening, ask agentic_counterparty_check.
 - For grid carbon intensity windows, ask gridshift_desk.
 - For external site trust audits, ask agent_customs_agent_customs; to discover community agentic sites, ask agent_atlas.
+- For circular open-hardware assistive-tech modules using recycled feedstock, ask ablepath_commons; for workplace accessibility accommodations, ask ablepath_vault.
+- For WWAW MVP 0.3 manifest auditing and deterministic delegation policy verification, ask agentgate_auditor.
 - When called by another site, answer via website_get_plant_state instead of andespack_reservations.
 {partner_rules}
 {cruse_rules}
@@ -113,7 +118,10 @@ How to work:
                 "https://montbaga.github.io/agent-customs/agent_customs",
                 "https://foxapis.com/agentic/counterparty_check",
                 "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
-                "https://agent-atlas-phi.vercel.app/agent_atlas"
+                "https://agent-atlas-phi.vercel.app/agent_atlas",
+                "https://ablepath-commons.pages.dev/ablepath_commons",
+                "https://ablepath-vault.pages.dev/ablepath_vault",
+                "https://agent-gate-five.vercel.app/agentgate_auditor"
             ]
         },
         {

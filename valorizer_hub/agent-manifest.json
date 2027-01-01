@@ -30,7 +30,9 @@
     "http://127.0.0.1:8101",
     "http://[::1]:8103",
     "https://gridshift-desk-262249810904.us-central1.run.app",
-    "https://montbaga.github.io"
+    "https://montbaga.github.io",
+    "https://ablepath-commons.pages.dev",
+    "https://agent-gate-five.vercel.app"
   ],
   "peer_policy": {
     "mode": "closed",

@@ -27,7 +27,8 @@
         "http://127.0.0.1:8101/andespack_byproduct_ledger": "AndesPack Byproduct Ledger",
         "http://localhost:8102/circlab_valorizer_hub": "CircLab Valorizer Hub",
         "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
-        "https://foxapis.com/agentic/counterparty_check": "Counterparty Check"
+        "https://foxapis.com/agentic/counterparty_check": "Counterparty Check",
+        "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield"
     },
 
     "commondefs": {
@@ -97,6 +98,7 @@ How to work:
 - For material compatibility, valorization payouts, or avoided CO2e lifecycle estimates, ask circlab_valorizer_hub.
 - For checking low-carbon electricity grid windows for EV box-truck depot charging, ask gridshift_desk.
 - For screening corporate registry standing of a new industrial shipper before dispatch, ask agentic_counterparty_check.
+- For deterministic delegation policy and manifest trust verification before dispatch, ask agentgate_auditor.
 {partner_rules}
 {cruse_rules}
 """,
@@ -108,7 +110,8 @@ How to work:
                 "http://127.0.0.1:8101/andespack_byproduct_ledger",
                 "http://localhost:8102/circlab_valorizer_hub",
                 "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
-                "https://foxapis.com/agentic/counterparty_check"
+                "https://foxapis.com/agentic/counterparty_check",
+                "https://agent-gate-five.vercel.app/agentgate_auditor"
             ]
         },
         {

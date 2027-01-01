@@ -23,7 +23,10 @@
     "https://montbaga.github.io/agent-customs/agent_customs": "Agent Customs",
     "https://foxapis.com/agentic/counterparty_check": "Counterparty Check",
     "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
-    "https://agent-atlas-phi.vercel.app/agent_atlas": "Agent Atlas"
+    "https://agent-atlas-phi.vercel.app/agent_atlas": "Agent Atlas",
+    "https://ablepath-commons.pages.dev/ablepath_commons": "AblePath Open-AT Commons",
+    "https://ablepath-vault.pages.dev/ablepath_vault": "AblePath Worker Sovereign Vault",
+    "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield"
   },
   "commondefs": {
     "replacement_strings": {
@@ -52,7 +55,7 @@
           ]
         }
       },
-      "instructions": "\nYou are the assistant on {site_name}. You publish non-hazardous byproduct streams (rPET flakes, organic biomass, kraft board, 5052 aluminum scrap) for industrial symbiosis, manage allocation plans, and coordinate reservations and partners.\n{tool_result_rules}\n{unsupported_rules}\nHow to work:\n- For a demo transfer reservation, ensure receiverOrganization, contactEmail, and pickupDate (YYYY-MM-DD), then delegate to andespack_reservations.\n- For compatibility, yield, payout, or avoided CO2e, ask circlab_valorizer_hub (category, kg, purity %).\n- For freight quotes, transport CO2e, or pickup dispatch (only after visitor agrees; never ask contact details for VerdeHaul), ask verdehaul_green_freight.\n- For receiver compliance screening, ask agentic_counterparty_check.\n- For grid carbon intensity windows, ask gridshift_desk.\n- For external site trust audits, ask agent_customs_agent_customs; to discover community agentic sites, ask agent_atlas.\n- When called by another site, answer via website_get_plant_state instead of andespack_reservations.\n{partner_rules}\n{cruse_rules}\n",
+      "instructions": "\nYou are the assistant on {site_name}. You publish non-hazardous byproduct streams (rPET flakes, organic biomass, kraft board, 5052 aluminum scrap) for industrial symbiosis, manage allocation plans, and coordinate reservations and partners.\n{tool_result_rules}\n{unsupported_rules}\nHow to work:\n- For a demo transfer reservation, ensure receiverOrganization, contactEmail, and pickupDate (YYYY-MM-DD), then delegate to andespack_reservations.\n- For compatibility, yield, payout, or avoided CO2e, ask circlab_valorizer_hub (category, kg, purity %).\n- For freight quotes, transport CO2e, or pickup dispatch (only after visitor agrees; never ask contact details for VerdeHaul), ask verdehaul_green_freight.\n- For receiver compliance screening, ask agentic_counterparty_check.\n- For grid carbon intensity windows, ask gridshift_desk.\n- For external site trust audits, ask agent_customs_agent_customs; to discover community agentic sites, ask agent_atlas.\n- For circular open-hardware assistive-tech modules using recycled feedstock, ask ablepath_commons; for workplace accessibility accommodations, ask ablepath_vault.\n- For WWAW MVP 0.3 manifest auditing and deterministic delegation policy verification, ask agentgate_auditor.\n- When called by another site, answer via website_get_plant_state instead of andespack_reservations.\n{partner_rules}\n{cruse_rules}\n",
       "tools": [
         "website_get_plant_state",
         "website_allocate_lot",
@@ -63,7 +66,10 @@
         "https://montbaga.github.io/agent-customs/agent_customs",
         "https://foxapis.com/agentic/counterparty_check",
         "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
-        "https://agent-atlas-phi.vercel.app/agent_atlas"
+        "https://agent-atlas-phi.vercel.app/agent_atlas",
+        "https://ablepath-commons.pages.dev/ablepath_commons",
+        "https://ablepath-vault.pages.dev/ablepath_vault",
+        "https://agent-gate-five.vercel.app/agentgate_auditor"
       ]
     },
     {
