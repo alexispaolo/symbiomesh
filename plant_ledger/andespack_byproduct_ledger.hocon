@@ -32,7 +32,12 @@
         "https://agent-atlas-phi.vercel.app/agent_atlas": "Agent Atlas",
         "https://ablepath-commons.pages.dev/ablepath_commons": "AblePath Open-AT Commons",
         "https://ablepath-vault.pages.dev/ablepath_vault": "AblePath Worker Sovereign Vault",
-        "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield"
+        "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield",
+        "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle": "DutyRules Oracle",
+        "https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse": "TariffPulse",
+        "https://keyrook-labs.github.io/beacongrid/beacongrid": "BeaconGrid",
+        "https://kaushik-srinivasan.github.io/pinned/pinned_index": "Pinned Manifest Index",
+        "https://ghea12.github.io/trustdesk/trustdesk": "TrustDesk"
     },
 
     "commondefs": {
@@ -92,18 +97,15 @@ Do not ask the visitor to confirm an irreversible action, in chat or with a conf
                 }
             },
             "instructions": """
-You are the assistant on {site_name}. You publish non-hazardous byproduct streams (rPET flakes, organic biomass, kraft board, 5052 aluminum scrap) for industrial symbiosis, manage allocation plans, and coordinate reservations and partners.
+You are the assistant on {site_name}. You publish byproduct streams (rPET, biomass, kraft, aluminum), manage allocations, and coordinate reservations and partners.
 {tool_result_rules}
 {unsupported_rules}
 How to work:
-- For a demo transfer reservation, ensure receiverOrganization, contactEmail, and pickupDate (YYYY-MM-DD), then delegate to andespack_reservations.
-- For compatibility, yield, payout, or avoided CO2e, ask circlab_valorizer_hub (category, kg, purity %).
-- For freight quotes, transport CO2e, or pickup dispatch (only after visitor agrees; never ask contact details for VerdeHaul), ask verdehaul_green_freight.
-- For receiver compliance screening, ask agentic_counterparty_check.
-- For grid carbon intensity windows, ask gridshift_desk.
-- For external site trust audits, ask agent_customs_agent_customs; to discover community agentic sites, ask agent_atlas.
-- For circular open-hardware assistive-tech modules using recycled feedstock, ask ablepath_commons; for workplace accessibility accommodations, ask ablepath_vault.
-- For WWAW MVP 0.3 manifest auditing and deterministic delegation policy verification, ask agentgate_auditor.
+- To reserve a lot, ensure receiverOrganization, contactEmail, pickupDate (YYYY-MM-DD), then delegate to andespack_reservations.
+- For yield, payout, or CO2e, ask circlab_valorizer_hub; for freight quotes/dispatch (only after visitor agrees; never ask VerdeHaul contacts), ask verdehaul_green_freight.
+- For compliance, grid windows, HS duties, or FTA rules, ask agentic_counterparty_check, gridshift_desk, duty_rules_oracle, or tariff_pulse_tariff_pulse.
+- For trust, discovery, or manifest audits, ask agent_customs_agent_customs, agent_atlas, agentgate_auditor, beacongrid_beacongrid, pinned_pinned_index, or trustdesk_trustdesk.
+- For circular open-hardware AT or workplace accommodations, ask ablepath_commons or ablepath_vault.
 - When called by another site, answer via website_get_plant_state instead of andespack_reservations.
 {partner_rules}
 {cruse_rules}
@@ -121,7 +123,12 @@ How to work:
                 "https://agent-atlas-phi.vercel.app/agent_atlas",
                 "https://ablepath-commons.pages.dev/ablepath_commons",
                 "https://ablepath-vault.pages.dev/ablepath_vault",
-                "https://agent-gate-five.vercel.app/agentgate_auditor"
+                "https://agent-gate-five.vercel.app/agentgate_auditor",
+                "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle",
+                "https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse",
+                "https://keyrook-labs.github.io/beacongrid/beacongrid",
+                "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+                "https://ghea12.github.io/trustdesk/trustdesk"
             ]
         },
         {

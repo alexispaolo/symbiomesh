@@ -29,7 +29,10 @@
         "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
         "https://montbaga.github.io/agent-customs/agent_customs": "Agent Customs",
         "https://ablepath-commons.pages.dev/ablepath_commons": "AblePath Open-AT Commons",
-        "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield"
+        "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield",
+        "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle": "DutyRules Oracle",
+        "https://keyrook-labs.github.io/beacongrid/beacongrid": "BeaconGrid",
+        "https://ghea12.github.io/trustdesk/trustdesk": "TrustDesk"
     },
 
     "commondefs": {
@@ -96,9 +99,9 @@ How to work:
 - To lock a staged intake offer, ensure supplierOrganization and targetDeliveryDate (YYYY-MM-DD), then delegate to circlab_agreements.
 - For available factory lots, purity, or docks, ask andespack_byproduct_ledger.
 - For freight quotes, CO2e, or pickup dispatch (only after visitor agrees; never ask contact details for VerdeHaul), ask verdehaul_green_freight.
-- For low-carbon grid windows, ask gridshift_desk.
-- For trust conformance checks, ask agent_customs_agent_customs; for delegation policy audits, ask agentgate_auditor.
-- For circular open-hardware AT modules using valorized feedstock, ask ablepath_commons.
+- For low-carbon grid windows or HS duties, ask gridshift_desk or duty_rules_oracle.
+- For trust or policy audits, ask agent_customs_agent_customs, agentgate_auditor, beacongrid_beacongrid, or trustdesk_trustdesk.
+- For circular open-hardware AT modules, ask ablepath_commons.
 - When called by another site, answer via website_get_valorizer_state and website_evaluate_batch instead of circlab_agreements.
 {partner_rules}
 {cruse_rules}
@@ -113,7 +116,10 @@ How to work:
                 "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
                 "https://montbaga.github.io/agent-customs/agent_customs",
                 "https://ablepath-commons.pages.dev/ablepath_commons",
-                "https://agent-gate-five.vercel.app/agentgate_auditor"
+                "https://agent-gate-five.vercel.app/agentgate_auditor",
+                "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle",
+                "https://keyrook-labs.github.io/beacongrid/beacongrid",
+                "https://ghea12.github.io/trustdesk/trustdesk"
             ]
         },
         {

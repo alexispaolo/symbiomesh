@@ -137,9 +137,9 @@ test("Compiled network JSONs declare 2-agent graphs with closed peer policies, v
   assert.match(canonicalInspector, /SHA-256/);
 
   const sites = [
-    ["plant_ledger", "andespack_byproduct_ledger.network.json", 9],
-    ["valorizer_hub", "circlab_valorizer_hub.network.json", 6],
-    ["green_freight", "verdehaul_green_freight.network.json", 5],
+    ["plant_ledger", "andespack_byproduct_ledger.network.json", 14],
+    ["valorizer_hub", "circlab_valorizer_hub.network.json", 9],
+    ["green_freight", "verdehaul_green_freight.network.json", 9],
   ];
   for (const [folder, netFile, expectedPeers] of sites) {
     const manifest = JSON.parse(await readFile(path.join(ROOT, folder, "agent-manifest.json"), "utf8"));

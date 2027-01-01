@@ -87,4 +87,4 @@ Apache-2.0
 ---
 
 ### Commercial Starter Kit & Custom Circular / B2B Prototypes
-Want the packaged 3-origin Open Agentic Web starter kit or a custom zero-backend rPET / RFQ calculator built in 48 hours? Explore **[SIXELA Kits](https://sixela-kits.vercel.app)** and 45 live prototypes at **[SIXELA Labs Demos](https://sixela-demos.vercel.app)**.
+Want the packaged 3-origin Open Agentic Web starter kit or a custom zero-backend rPET / RFQ calculator built in 48 hours? Explore **[SIXELA Kits](https://sixela-kits.vercel.app)** and 50 live prototypes at **[SIXELA Labs Demos](https://sixela-demos.vercel.app)**.

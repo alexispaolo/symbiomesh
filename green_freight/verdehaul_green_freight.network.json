@@ -22,7 +22,11 @@
     "http://localhost:8102/circlab_valorizer_hub": "CircLab Valorizer Hub",
     "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
     "https://foxapis.com/agentic/counterparty_check": "Counterparty Check",
-    "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield"
+    "https://agent-gate-five.vercel.app/agentgate_auditor": "AgentGate Trust Shield",
+    "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle": "DutyRules Oracle",
+    "https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse": "TariffPulse",
+    "https://kaushik-srinivasan.github.io/pinned/pinned_index": "Pinned Manifest Index",
+    "https://ghea12.github.io/trustdesk/trustdesk": "TrustDesk"
   },
   "commondefs": {
     "replacement_strings": {
@@ -51,7 +55,7 @@
           ]
         }
       },
-      "instructions": "\nYou are the assistant on the {site_name} website. You operate VerdeHaul's low-emission industrial symbiosis haulage fleet (electric box trucks, B100 biodiesel flatbeds, and heavy circular roll-off haulers), calculate deterministic freight costs and transport CO2e footprints, and coordinate demo chain-of-custody pickup dispatches.\n{tool_result_rules}\n{unsupported_rules}\nHow to work:\n- For a pickup dispatch requested on this page, collect category, weightKg, distanceKm, pickupDate (YYYY-MM-DD), organization, email, and originDock, then delegate to verdehaul_dispatches with all details in one request.\n- When called from a partner site to dispatch a pickup, use website_dispatch_pickup directly instead of verdehaul_dispatches; never ask for visitor contact details because they enter them in VerdeHaul's own window.\n- For available factory byproduct lots, ask andespack_byproduct_ledger.\n- For material compatibility, valorization payouts, or avoided CO2e lifecycle estimates, ask circlab_valorizer_hub.\n- For checking low-carbon electricity grid windows for EV box-truck depot charging, ask gridshift_desk.\n- For screening corporate registry standing of a new industrial shipper before dispatch, ask agentic_counterparty_check.\n- For deterministic delegation policy and manifest trust verification before dispatch, ask agentgate_auditor.\n{partner_rules}\n{cruse_rules}\n",
+      "instructions": "\nYou are the assistant on {site_name}. You run VerdeHaul's low-emission haulage fleet (EV vans, B100 flatbeds, roll-offs), compute freight cost and transport CO2e, and book demo pickup dispatches.\n{tool_result_rules}\n{unsupported_rules}\nHow to work:\n- For a page-local pickup dispatch, collect category, weightKg, distanceKm, pickupDate (YYYY-MM-DD), organization, email, originDock, then delegate to verdehaul_dispatches.\n- When called by a partner to dispatch, call website_dispatch_pickup directly; never ask visitor contact details.\n- For factory lots, ask andespack_byproduct_ledger; for valorization/CO2e, ask circlab_valorizer_hub; for EV charging windows, ask gridshift_desk.\n- For shipper screening, HS duty, or FTA origin rules, ask agentic_counterparty_check, duty_rules_oracle, or tariff_pulse_tariff_pulse.\n- For policy, manifest hash, or trust audits, ask agentgate_auditor, pinned_pinned_index, or trustdesk_trustdesk.\n{partner_rules}\n{cruse_rules}\n",
       "tools": [
         "website_get_freight_state",
         "website_calculate_route_quote",
@@ -61,7 +65,11 @@
         "http://localhost:8102/circlab_valorizer_hub",
         "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
         "https://foxapis.com/agentic/counterparty_check",
-        "https://agent-gate-five.vercel.app/agentgate_auditor"
+        "https://agent-gate-five.vercel.app/agentgate_auditor",
+        "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle",
+        "https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse",
+        "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+        "https://ghea12.github.io/trustdesk/trustdesk"
       ]
     },
     {
