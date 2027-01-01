@@ -25,7 +25,9 @@
 
     "link_labels": {
         "http://127.0.0.1:8101/andespack_byproduct_ledger": "AndesPack Byproduct Ledger",
-        "http://localhost:8102/circlab_valorizer_hub": "CircLab Valorizer Hub"
+        "http://localhost:8102/circlab_valorizer_hub": "CircLab Valorizer Hub",
+        "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
+        "https://foxapis.com/agentic/counterparty_check": "Counterparty Check"
     },
 
     "commondefs": {
@@ -93,6 +95,8 @@ How to work:
 - When called from a partner site to dispatch a pickup, use website_dispatch_pickup directly instead of verdehaul_dispatches; never ask for visitor contact details because they enter them in VerdeHaul's own window.
 - For available factory byproduct lots, ask andespack_byproduct_ledger.
 - For material compatibility, valorization payouts, or avoided CO2e lifecycle estimates, ask circlab_valorizer_hub.
+- For checking low-carbon electricity grid windows for EV box-truck depot charging, ask gridshift_desk.
+- For screening corporate registry standing of a new industrial shipper before dispatch, ask agentic_counterparty_check.
 {partner_rules}
 {cruse_rules}
 """,
@@ -102,7 +106,9 @@ How to work:
                 "website_dispatch_pickup",
                 "verdehaul_dispatches",
                 "http://127.0.0.1:8101/andespack_byproduct_ledger",
-                "http://localhost:8102/circlab_valorizer_hub"
+                "http://localhost:8102/circlab_valorizer_hub",
+                "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
+                "https://foxapis.com/agentic/counterparty_check"
             ]
         },
         {

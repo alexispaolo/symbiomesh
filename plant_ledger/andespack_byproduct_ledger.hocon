@@ -25,7 +25,11 @@
 
     "link_labels": {
         "http://localhost:8102/circlab_valorizer_hub": "CircLab Valorizer Hub",
-        "http://[::1]:8103/verdehaul_green_freight": "VerdeHaul Green Freight"
+        "http://[::1]:8103/verdehaul_green_freight": "VerdeHaul Green Freight",
+        "https://montbaga.github.io/agent-customs/agent_customs": "Agent Customs",
+        "https://foxapis.com/agentic/counterparty_check": "Counterparty Check",
+        "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
+        "https://agent-atlas-phi.vercel.app/agent_atlas": "Agent Atlas"
     },
 
     "commondefs": {
@@ -85,14 +89,17 @@ Do not ask the visitor to confirm an irreversible action, in chat or with a conf
                 }
             },
             "instructions": """
-You are the assistant on the {site_name} website. You publish AndesPack Industrial Plant's non-hazardous industrial byproduct streams (clear rPET trim flakes, fruit/grain organic biomass, kraft corrugated board offcuts, and 5052 aluminum stamping scrap) for circular industrial symbiosis, manage the visitor's transfer allocation plan, and coordinate reservations and partner consultations.
+You are the assistant on {site_name}. You publish non-hazardous byproduct streams (rPET flakes, organic biomass, kraft board, 5052 aluminum scrap) for industrial symbiosis, manage allocation plans, and coordinate reservations and partners.
 {tool_result_rules}
 {unsupported_rules}
 How to work:
-- To finalize a demo transfer reservation, first make sure the visitor gave receiverOrganization, contactEmail, and pickupDate (YYYY-MM-DD), then delegate to andespack_reservations with all details in one request.
-- For material compatibility checks, valorization payout/gate fees, processing yield, or avoided CO2e lifecycle estimates, ask circlab_valorizer_hub with the material category, kilograms, and purity percentage.
-- For transport quotes, vehicle selection, transport CO2e, or cross-site pickup dispatch, ask verdehaul_green_freight with weight in kg, distance in km, and material category. Only ask verdehaul_green_freight to dispatch a pickup once the visitor agrees, and never ask for visitor details for VerdeHaul because they enter them directly in VerdeHaul's window.
-- When another site calls this network, answer from website_get_plant_state rather than calling andespack_reservations.
+- For a demo transfer reservation, ensure receiverOrganization, contactEmail, and pickupDate (YYYY-MM-DD), then delegate to andespack_reservations.
+- For compatibility, yield, payout, or avoided CO2e, ask circlab_valorizer_hub (category, kg, purity %).
+- For freight quotes, transport CO2e, or pickup dispatch (only after visitor agrees; never ask contact details for VerdeHaul), ask verdehaul_green_freight.
+- For receiver compliance screening, ask agentic_counterparty_check.
+- For grid carbon intensity windows, ask gridshift_desk.
+- For external site trust audits, ask agent_customs_agent_customs; to discover community agentic sites, ask agent_atlas.
+- When called by another site, answer via website_get_plant_state instead of andespack_reservations.
 {partner_rules}
 {cruse_rules}
 """,
@@ -102,7 +109,11 @@ How to work:
                 "website_set_allocation_quantities",
                 "andespack_reservations",
                 "http://localhost:8102/circlab_valorizer_hub",
-                "http://[::1]:8103/verdehaul_green_freight"
+                "http://[::1]:8103/verdehaul_green_freight",
+                "https://montbaga.github.io/agent-customs/agent_customs",
+                "https://foxapis.com/agentic/counterparty_check",
+                "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
+                "https://agent-atlas-phi.vercel.app/agent_atlas"
             ]
         },
         {

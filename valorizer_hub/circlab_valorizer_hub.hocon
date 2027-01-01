@@ -25,7 +25,9 @@
 
     "link_labels": {
         "http://127.0.0.1:8101/andespack_byproduct_ledger": "AndesPack Byproduct Ledger",
-        "http://[::1]:8103/verdehaul_green_freight": "VerdeHaul Green Freight"
+        "http://[::1]:8103/verdehaul_green_freight": "VerdeHaul Green Freight",
+        "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
+        "https://montbaga.github.io/agent-customs/agent_customs": "Agent Customs"
     },
 
     "commondefs": {
@@ -92,6 +94,8 @@ How to work:
 - To lock a demo intake agreement for the currently staged offer, first ensure the visitor provided supplierOrganization and targetDeliveryDate (YYYY-MM-DD), then delegate to circlab_agreements with all details in one request.
 - For available factory byproduct lots, quantities, purity specs, or pickup docks, ask andespack_byproduct_ledger.
 - For green freight pricing, vehicle selection, transport CO2e, or cross-site pickup dispatch, ask verdehaul_green_freight. Only ask verdehaul_green_freight to dispatch a pickup once the visitor agrees, and never ask for visitor details for VerdeHaul because they enter them directly in VerdeHaul's window.
+- For checking low-carbon electricity grid windows before running high-energy rPET pelletizing or aluminum remelt cycles, ask gridshift_desk.
+- For verifying external partner site conformance or trust posture before exchanging data, ask agent_customs_agent_customs.
 - When another site calls this network, answer using website_get_valorizer_state and website_evaluate_batch rather than calling circlab_agreements.
 {partner_rules}
 {cruse_rules}
@@ -102,7 +106,9 @@ How to work:
                 "website_stage_intake_offer",
                 "circlab_agreements",
                 "http://127.0.0.1:8101/andespack_byproduct_ledger",
-                "http://[::1]:8103/verdehaul_green_freight"
+                "http://[::1]:8103/verdehaul_green_freight",
+                "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
+                "https://montbaga.github.io/agent-customs/agent_customs"
             ]
         },
         {

@@ -137,17 +137,17 @@ test("Compiled network JSONs declare 2-agent graphs with closed peer policies, v
   assert.match(canonicalInspector, /SHA-256/);
 
   const sites = [
-    ["plant_ledger", "andespack_byproduct_ledger.network.json"],
-    ["valorizer_hub", "circlab_valorizer_hub.network.json"],
-    ["green_freight", "verdehaul_green_freight.network.json"],
+    ["plant_ledger", "andespack_byproduct_ledger.network.json", 6],
+    ["valorizer_hub", "circlab_valorizer_hub.network.json", 4],
+    ["green_freight", "verdehaul_green_freight.network.json", 4],
   ];
-  for (const [folder, netFile] of sites) {
+  for (const [folder, netFile, expectedPeers] of sites) {
     const manifest = JSON.parse(await readFile(path.join(ROOT, folder, "agent-manifest.json"), "utf8"));
     const network = JSON.parse(await readFile(path.join(ROOT, folder, netFile), "utf8"));
     const siteInspector = await readFile(path.join(ROOT, folder, "oaw-trust-inspector.js"), "utf8");
     assert.equal(siteInspector, canonicalInspector, `${folder} oaw-trust-inspector.js is out of sync`);
     assert.equal(manifest.peer_policy.mode, "closed");
-    assert.equal(manifest.allowed_peers.length, 2);
+    assert.equal(manifest.allowed_peers.length, expectedPeers);
     const llmAgents = network.tools.filter((t) => typeof t.instructions === "string");
     assert.equal(llmAgents.length, 2, `${folder} should have exactly 2 LLM agents (front + specialist)`);
   }

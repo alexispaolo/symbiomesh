@@ -28,12 +28,16 @@
   },
   "allowed_peers": [
     "http://localhost:8102",
-    "http://[::1]:8103"
+    "http://[::1]:8103",
+    "https://montbaga.github.io",
+    "https://foxapis.com",
+    "https://gridshift-desk-262249810904.us-central1.run.app",
+    "https://agent-atlas-phi.vercel.app"
   ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Calls only the industrial symbiosis partner sites in allowed_peers after the visitor agrees on the consent card, plus page-local actions."
+    "note": "Calls only the industrial symbiosis corridor and verified Open Agentic Web community partner sites in allowed_peers after the visitor agrees on the consent card, plus page-local actions."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

@@ -19,7 +19,9 @@
   },
   "link_labels": {
     "http://127.0.0.1:8101/andespack_byproduct_ledger": "AndesPack Byproduct Ledger",
-    "http://localhost:8102/circlab_valorizer_hub": "CircLab Valorizer Hub"
+    "http://localhost:8102/circlab_valorizer_hub": "CircLab Valorizer Hub",
+    "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "GridShift Desk + CarbonPulse Oracle",
+    "https://foxapis.com/agentic/counterparty_check": "Counterparty Check"
   },
   "commondefs": {
     "replacement_strings": {
@@ -48,14 +50,16 @@
           ]
         }
       },
-      "instructions": "\nYou are the assistant on the {site_name} website. You operate VerdeHaul's low-emission industrial symbiosis haulage fleet (electric box trucks, B100 biodiesel flatbeds, and heavy circular roll-off haulers), calculate deterministic freight costs and transport CO2e footprints, and coordinate demo chain-of-custody pickup dispatches.\n{tool_result_rules}\n{unsupported_rules}\nHow to work:\n- For a pickup dispatch requested on this page, collect category, weightKg, distanceKm, pickupDate (YYYY-MM-DD), organization, email, and originDock, then delegate to verdehaul_dispatches with all details in one request.\n- When called from a partner site to dispatch a pickup, use website_dispatch_pickup directly instead of verdehaul_dispatches; never ask for visitor contact details because they enter them in VerdeHaul's own window.\n- For available factory byproduct lots, ask andespack_byproduct_ledger.\n- For material compatibility, valorization payouts, or avoided CO2e lifecycle estimates, ask circlab_valorizer_hub.\n{partner_rules}\n{cruse_rules}\n",
+      "instructions": "\nYou are the assistant on the {site_name} website. You operate VerdeHaul's low-emission industrial symbiosis haulage fleet (electric box trucks, B100 biodiesel flatbeds, and heavy circular roll-off haulers), calculate deterministic freight costs and transport CO2e footprints, and coordinate demo chain-of-custody pickup dispatches.\n{tool_result_rules}\n{unsupported_rules}\nHow to work:\n- For a pickup dispatch requested on this page, collect category, weightKg, distanceKm, pickupDate (YYYY-MM-DD), organization, email, and originDock, then delegate to verdehaul_dispatches with all details in one request.\n- When called from a partner site to dispatch a pickup, use website_dispatch_pickup directly instead of verdehaul_dispatches; never ask for visitor contact details because they enter them in VerdeHaul's own window.\n- For available factory byproduct lots, ask andespack_byproduct_ledger.\n- For material compatibility, valorization payouts, or avoided CO2e lifecycle estimates, ask circlab_valorizer_hub.\n- For checking low-carbon electricity grid windows for EV box-truck depot charging, ask gridshift_desk.\n- For screening corporate registry standing of a new industrial shipper before dispatch, ask agentic_counterparty_check.\n{partner_rules}\n{cruse_rules}\n",
       "tools": [
         "website_get_freight_state",
         "website_calculate_route_quote",
         "website_dispatch_pickup",
         "verdehaul_dispatches",
         "http://127.0.0.1:8101/andespack_byproduct_ledger",
-        "http://localhost:8102/circlab_valorizer_hub"
+        "http://localhost:8102/circlab_valorizer_hub",
+        "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
+        "https://foxapis.com/agentic/counterparty_check"
       ]
     },
     {
